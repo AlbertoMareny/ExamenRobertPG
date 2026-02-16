@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+# Si tuvieras una carpeta de datos local para Docker
+db_data/
